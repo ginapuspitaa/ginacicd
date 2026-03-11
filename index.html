@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Company Profile - Gina</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+line-height:1.6;
+}
+
+/* Navbar */
+nav{
+background:#4f46e5;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 10%;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:20px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* Hero */
+.hero{
+height:90vh;
+background:linear-gradient(to right,#7c3aed,#4f46e5);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:20px;
+}
+
+/* Section */
+section{
+padding:60px 10%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+font-size:32px;
+color:#333;
+}
+
+/* About */
+.about{
+display:flex;
+gap:40px;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.about img{
+width:350px;
+border-radius:10px;
+}
+
+/* Services */
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#f4f4f4;
+padding:20px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Contact */
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:10px 0;
+}
+
+/* Footer */
+footer{
+background:#4f46e5;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+<h2>Gina Corp</h2>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+<h1>Welcome to Gina Company</h1>
+<p>Solusi Digital & Teknologi untuk Bisnis Anda</p>
+</section>
+
+<!-- About -->
+<section id="about">
+<h2 class="section-title">Tentang Kami</h2>
+
+<div class="about">
+<img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="office">
+
+<div>
+<h3>Gina Company</h3>
+<p>
+Gina Company adalah perusahaan yang bergerak di bidang teknologi dan pengembangan
+website. Kami membantu bisnis berkembang melalui solusi digital modern seperti
+website company profile, sistem informasi, dan aplikasi berbasis web.
+</p>
+
+<p>
+Dengan tim profesional dan teknologi terbaru, kami berkomitmen memberikan
+layanan terbaik bagi klien.
+</p>
+</div>
+</div>
+</section>
+
+<!-- Services -->
+<section id="services">
+<h2 class="section-title">Layanan Kami</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Web Development</h3>
+<p>Membuat website modern, cepat, dan responsif untuk bisnis Anda.</p>
+</div>
+
+<div class="card">
+<h3>UI / UX Design</h3>
+<p>Mendesain tampilan aplikasi yang menarik dan mudah digunakan.</p>
+</div>
+
+<div class="card">
+<h3>System Development</h3>
+<p>Mengembangkan sistem informasi sesuai kebutuhan perusahaan.</p>
+</div>
+
+</div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact">
+<p>Email : ginacompany@email.com</p>
+<p>Phone : 0812-3456-7890</p>
+<p>Address : Jakarta, Indonesia</p>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Gina Company Profile. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
